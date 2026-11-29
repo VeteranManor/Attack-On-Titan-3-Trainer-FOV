@@ -30,4 +30,4 @@ Ready to jump into the action? Head over to the releases page to download the la
 👉 [**Download from Releases**](../../releases)
 
 *Note: Make sure to use the free key provided at the top of this page to activate the trainer upon your first launch.*
-                    
+                     
